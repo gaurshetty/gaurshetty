@@ -91,7 +91,7 @@ Experience across full-stack application development, REST API design, database 
 - Built background workers for node-state synchronization, idle-node shutdown, reservation timeouts, and job-triggered node starts.
 - Integrated configurable job monitoring across AWS Deadline Cloud, Qube, and a local stub.
 
-### UCORE — Nissan
+### UCORE
 **Technologies:** Python, Django, React, TypeScript, Material UI, PostgreSQL, AWS Deadline, Pytest
 
 - Developed Django APIs for car models, materials, scenes, and render jobs.
